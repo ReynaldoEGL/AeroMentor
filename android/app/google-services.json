@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "255323265131",
+    "project_id": "aeromentor-83564",
+    "storage_bucket": "aeromentor-83564.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:255323265131:android:7802b849583e52637cf92e",
+        "android_client_info": {
+          "package_name": "com.reynaldoegl.aeromentor"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCi-F9ow11Bj43MMk6gKyJdFIRC9-K-jtk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
